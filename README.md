@@ -1,4 +1,4 @@
-# Frigu — firmware da ESP32-S3-CAM
+# Frigu firmware da ESP32-S3-CAM
 
 Firmware do mini frigorífico do Frigu (Projeto Interdisciplinar 2, 2026/2027), para a Goouuu ESP32-S3-CAM (N16R8) com câmara OV3660, feito em PlatformIO com o framework Arduino.
 
